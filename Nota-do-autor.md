@@ -1,0 +1,9 @@
+Antes de tudo, quero agradecer a você - o leitor - por ter tirado tempo de sua agenda ocupada para ler este livro. O "REST sem perturbações" não foi projetado para ser um livro que cobre todas as linhas de código em relação à construção de sua API, mas sim um livro que o leva de volta ao básico e se concentra em como não apenas construir uma API, mas construir uma vida e duradoura API que seus usuários irão adorar. Uma API que é cuidadosamente criada para ser extensível, flexível e que economizará tempo, dinheiro e energia para seus usuários a longo prazo.
+
+Como esta é a primeira edição deste livro, eu pediria que, se você encontrar erros, esteja disposto a perdoá-los e me avise para que possam ser corrigidos. Este feedback será muito importante e pode ser direcionado para [me@mikestowe.com](mailto:me@mikestowe.com) com o tema "Errata".
+
+Por favor, entenda também que, embora eu adorasse responder a qualquer pergunta, isto não pode ser viável do ponto de vista do tempo. Mas eu encorajaria a todos a postar livremente nos Fóruns MuleSoft (sob API), e eu, um membro de minha equipe ou alguém de nossa comunidade terá prazer em ajudar.
+
+Gostaria também de agradecer ao Dr. Roy Fielding por ser extremamente gracioso em me deixar incluir seus diagramas originais de dissertação de doutorado neste livro para demonstrar como diferentes restrições de REST trabalham em conjunto.
+
+Gostaria também de agradecer a Arnaud Lauret (@apihandyman) e Jason Harmon (@jharmn) por doarem seu tempo para revisar este livro antes de sua publicação. Além de um agradecimento muito grande a Phil Hunter que passou incontáveis horas editando cópias, e Chris Payne (@chrisypayne) que meticulosamente projetou a incrível capa deste livro.
