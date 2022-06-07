@@ -15,3 +15,13 @@ Um dos maiores desafios da construção de um API é construir uma que seja a ú
 Neste livro, vamos dar uma olhada em alguns dos diferentes tipos de APIs, mas então mudaremos de marcha e nos concentraremos na construção de uma REST API conforme definido pelo Dr. Roy Fielding. Cobriremos princípios importantes que são freqüentemente ignorados - e enquanto algumas delas podem parecer um pouco dolorosas ou apenas darão mais trabalho, você descobrirá que, aderindo as melhores práticas, você não apenas irá criar uma API melhor, mas economizará muito tempo e dinheiro fazendo isso.
 
 Portanto, sem mais delongas, vamos começar.
+
+## Web APIs
+
+Uma Web API, também conhecida como Serviço Web, fornece uma interface para Aplicações Web, ou aplicações que precisam se conectar umas com as outras através da Internet para se comunicar. Até o momento, existem mais de 13.000 APIs públicas que podem ser usadas para fazer de tudo, desde a verificação de trânsito e do tempo, até atualizar seu status na rede social, enviar Tweets, e até mesmo fazer pagamentos.
+
+Além dos 13.000 APIs públicas, há centenas de milhares de mais APIs Web privadas, ou APIs que não estão disponíveis para consumo pelo público em geral, e que são utilizadas pelas empresas para ampliar suas capacidades e serviços em uma ampla gama de casos de uso, incluindo múltiplos dispositivos.
+
+Uma das formas mais comuns de um dispositivo privado de interface inter-dispositivo Web APIs seria ser uma API escrita para uma aplicação móvel que permite à empresa transmitir dados para o aplicativo em seu telefone.
+
+Desde 2005, o uso de Web APIs explodiu exponencialmente, e múltiplos formatos e padrões Web foram criados à medida em que a tecnologia foi avançado:
