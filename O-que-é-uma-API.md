@@ -31,11 +31,13 @@ Desde cedo, um dos formatos empresariais mais populares para APIs foi o SOAP. Co
 ## SOAP
 ```
 <?xml version="1.0"?>
-<soap:Envelope xmlns:soap="http://www.w3.org/2001/12/soap-envelope" soap:encodingStyle="http://www.w3.org/2001/12/soapencoding">
-<soap:Body xmlns:m="http://www.example.com/weather">
-<m:GetWeather>
-<m:ZipCode>94108</m:ZipCode>
-</m:GetWeather>
-</soap:Body>
+<soap:Envelope
+	xmlns:soap="http://www.w3.org/2001/12/soap-envelope" soap:encodingStyle="http://www.w3.org/2001/12/soapencoding">
+	<soap:Body
+		xmlns:m="http://www.example.com/weather">
+		<m:GetWeather>
+			<m:ZipCode>94108</m:ZipCode>
+		</m:GetWeather>
+	</soap:Body>
 </soap:Envelope>
 ```
