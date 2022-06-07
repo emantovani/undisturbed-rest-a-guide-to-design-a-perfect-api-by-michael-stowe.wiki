@@ -25,3 +25,17 @@ Além dos 13.000 APIs públicas, há centenas de milhares de mais APIs Web priva
 Uma das formas mais comuns de um dispositivo privado de interface inter-dispositivo Web APIs seria ser uma API escrita para uma aplicação móvel que permite à empresa transmitir dados para o aplicativo em seu telefone.
 
 Desde 2005, o uso de Web APIs explodiu exponencialmente, e múltiplos formatos e padrões Web foram criados à medida em que a tecnologia foi avançado:
+
+Desde cedo, um dos formatos empresariais mais populares para APIs foi o SOAP. Com o surgimento do JavaScript Object Notation (JSON), vimos mais confiança no HTTP e o crescimento do JSON-RPC APIs, enquanto o REST cresceu em popularidade e rapidamente se tornou o padrão de fato para APIs Web hoje.
+
+## SOAP
+```
+<?xml version="1.0"?>
+<soap:Envelope xmlns:soap="http://www.w3.org/2001/12/soap-envelope" soap:encodingStyle="http://www.w3.org/2001/12/soapencoding">
+<soap:Body xmlns:m="http://www.example.com/weather">
+<m:GetWeather>
+<m:ZipCode>94108</m:ZipCode>
+</m:GetWeather>
+</soap:Body>
+</soap:Envelope>
+```
