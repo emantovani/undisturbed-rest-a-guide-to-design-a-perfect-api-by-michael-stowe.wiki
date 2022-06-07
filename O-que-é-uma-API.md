@@ -1,1 +1,17 @@
-OK
+Em termos simples, API é o acrônimo de Application Programming Interface, sendo um software intermediário que permite que duas aplicações falem uma com a outra. De fato, cada vez que você verifica o tempo em seu telefone, usa o aplicativo do Facebook ou envia uma mensagem instantânea, você está usando uma API.
+
+Cada vez que você usa um desses aplicativos, seu telefone está se conectando à Internet e enviando dados para um servidor. O servidor então recupera esses dados, interpreta-os, executa as ações necessárias e os envia de volta para o seu telefone. O aplicativo então interpreta esses dados e lhe apresenta as informações que você queria em um formato humano e legível.
+
+No entanto, o que uma API realmente faz é fornecer uma camada de segurança. Como você está fazendo ligações sucintas e explícitas, os dados de seu telefone nunca são totalmente expostos ao servidor, da mesma forma o servidor nunca é totalmente exposto ao seu telefone. Em vez disso, cada um se comunica com pequenos pacotes de dados, compartilhando apenas o que é necessário, como se você estivesse pedindo comida de uma janela de drive-through. Você diz ao servidor o que você gostaria de comer, eles lhe dizem o que precisam em troca e então, no final, você recebe sua refeição.
+
+## Muitos tipos de API
+
+Há muitos tipos de APIs. Por exemplo, você já deve ter ouvido falar em Java APIs, ou interfaces dentro de classes que permitem que os objetos falem uns com os outros na linguagem de programação Java. Junto com as APIs centradas em programas, há também Web APIs como o Simple Object Access Protocol (SOAP), Remote Procedimento Call (RPC), e talvez o mais popular - pelo menos no nome... Transferência Representativa do Estado (REST).
+
+Embora a função de um API possa ser bastante simples e direta, o processo de escolha do tipo a construir, entendendo por que esse tipo de API é melhor para sua aplicação, e então projetá-la para funcionar efetivamente provou-se ser muito mais difícil.
+
+Um dos maiores desafios da construção de um API é construir uma que seja a última. Isto é especialmente verdadeiro para as APIs da Web, onde você está criando tanto um contrato entre você e seus usuários e um contrato de programação entre seu servidor e o cliente.
+
+Neste livro, vamos dar uma olhada em alguns dos diferentes tipos de APIs, mas então mudaremos de marcha e nos concentraremos na construção de uma REST API conforme definido pelo Dr. Roy Fielding. Cobriremos princípios importantes que são freqüentemente ignorados - e enquanto algumas delas podem parecer um pouco dolorosas ou apenas darão mais trabalho, você descobrirá que, aderindo as melhores práticas, você não apenas irá criar uma API melhor, mas economizará muito tempo e dinheiro fazendo isso.
+
+Portanto, sem mais delongas, vamos começar.
