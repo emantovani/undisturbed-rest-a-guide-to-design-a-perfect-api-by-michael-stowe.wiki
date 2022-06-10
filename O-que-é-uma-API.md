@@ -1,6 +1,6 @@
-Em termos simples, API é o acrônimo de Application Programming Interface, sendo um software intermediário que permite que duas aplicações falem uma com a outra. De fato, cada vez que você verifica o tempo em seu telefone, usa o aplicativo do Facebook ou envia uma mensagem instantânea, você está usando uma API.
+Em termos simples, API é o acrônimo de Application Programming Interface (Interface de Programação de Aplicações em português), sendo um software intermediário que permite que duas aplicações fale uma com a outra. De fato, cada vez que você verifica a previsão do tempo, usa o Facebook ou envia uma mensagem instantânea em seu telefone, você está usando uma API.
 
-Cada vez que você usa um desses aplicativos, seu telefone está se conectando à Internet e enviando dados para um servidor. O servidor então recupera esses dados, interpreta-os, executa as ações necessárias e os envia de volta para o seu telefone. O aplicativo então interpreta esses dados e lhe apresenta as informações que você queria em um formato humano e legível.
+Cada vez que você usa um desses aplicativos, seu telefone está se conectando à internet e enviando dados para um servidor. O servidor então recupera esses dados, os interpreta, executa as ações necessárias e as envia de volta para o seu telefone. O aplicativo então interpreta esses dados e lhe apresenta as informações que você queria em um formato humano e legível.
 
 No entanto, o que uma API realmente faz é fornecer uma camada de segurança. Como você está fazendo ligações sucintas e explícitas, os dados de seu telefone nunca são totalmente expostos ao servidor, da mesma forma o servidor nunca é totalmente exposto ao seu telefone. Em vez disso, cada um se comunica com pequenos pacotes de dados, compartilhando apenas o que é necessário, como se você estivesse pedindo comida de uma janela de drive-through. Você diz ao servidor o que você gostaria de comer, eles lhe dizem o que precisam em troca e então, no final, você recebe sua refeição.
 
@@ -50,3 +50,16 @@ Desde cedo, o SOAP não teve o apoio mais forte em todas as línguaguens de prog
 Por outro lado, as Remote Procedure Calls, ou RPC APIs, são muito mais rápidas e fáceis de implementar do que as SOAP. O XML-RPC foi a base do SOAP, embora muitos continuassem a utilizá-lo em sua forma mais genérica, fazendo chamadas simples por HTTP com os dados formatados como XML.
 
 Entretanto, como o SOAP, as chamadas RPC são fortemente acopladas e exigem que o usuário não só saiba o nome do procedimento, mas muitas vezes também a ordem dos parâmetros. Isto significa que os desenvolvedores teriam que gastar muito tempo passando pela documentação para utilizar uma API XML-RPC e manter a documentação em sincronia com a API era da maior importância, caso contrário as tentativas de um desenvolvedor de integrá-la seriam inúteis.
+
+## JSON-RPC
+
+Introduzido em 2002, o JSON - JavaScript Object Notation - foi desenvolvido pelo State Software, Inc. e se tornou mais famosa por Douglas Crawford. O formato foi originalmente projetado para tirar proveito da capacidade do JavaScript de agir como um sistema de mensagens entre o cliente e o navegador (pense em _AJAX_).
+
+O JSON foi então desenvolvido para fornecer um formato simples e conciso que pudesse também capturar estados e tipos de dados, permitindo uma rápida desserialização.
+
+O Yahoo começou a tirar proveito do JSON em 2005, rapidamente seguido por Google em 2006. Desde então, o JSON tem desfrutado de rápida adoção e amplo suporte pelas linguagens de programação, tornando-se o formato de escolha para a maioria dos desenvolvedores.
+Você pode ver a simplicidade que o JSON trouxe à formatação de dados comparando-o com o formato SOAP/ XML acima:
+
+```
+{"zipCode": "94108"}
+```
