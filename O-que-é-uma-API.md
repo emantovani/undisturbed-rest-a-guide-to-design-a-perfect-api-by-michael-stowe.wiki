@@ -71,3 +71,11 @@ No entanto, enquanto o JSON apresentou uma melhoria acentuada em relação ao XM
 Agora a escolha mais popular para o desenvolvimento de APIs, REST ou RESTful APIs foram projetadas para tirar proveito dos protocolos existentes. Enquanto REST pode ser usado sobre quase qualquer protocolo, ele normalmente tira vantagem do HTTP quando usado para APIs Web. Isto significa que os desenvolvedores não precisam instalar bibliotecas ou software adicional para tirar vantagem de uma API REST.
 
 Como definido pelo Dr. Roy Fielding em sua dissertação de doutorado de 2000, REST também oferece uma incrível camada de flexibilidade. Como os dados não serem vinculados a métodos e recursos, REST tem a capacidade de lidar com múltiplos tipos de chamadas, retornar diferentes formatos de dados e até mesmo mudar estruturalmente com o implementação correta de hipermídia.
+
+** TABELA **
+
+Como você pode ver nesta tabela, cada tipo de API oferece diferentes pontos fortes e fracos. REST, no entanto, proporciona uma quantidade substancial de liberdade e flexibilidade, permitindo-lhe construir uma API que atenda às suas necessidades e ao mesmo tempo atendendo às necessidades de clientes diversos.
+
+Ao contrário do SOAP, o REST não se limita ao XML, mas pode devolver o XML, JSON, YAML ou qualquer outro formato, dependendo do que o cliente solicitar. E ao contrário do RPC, os usuários não são obrigados a conhecer os nomes dos procedimentos ou parâmetros em uma ordem específica.
+
+Porém você também perde a capacidade de manter o estado em REST, como por exemplo dentro de sessões, podendo ser mais difícil para os desenvolvedores mais novos utiliza-lo. É também importante entendermos o que torna uma REST API RESTful, e porque estas restrições existem antes de construir sua API. Afinal de contas, se você não entender porque algo é projetado da maneira que é, é mais provável que você desconsidere certos elementos e desvie-se do curso, muitas vezes dificultando seu esforços sem mesmo se dar conta.
