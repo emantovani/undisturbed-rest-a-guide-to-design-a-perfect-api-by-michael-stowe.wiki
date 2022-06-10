@@ -29,6 +29,9 @@ Desde 2005, o uso de Web APIs explodiu exponencialmente, e múltiplos formatos e
 Desde cedo, um dos formatos empresariais mais populares para APIs foi o SOAP. Com o surgimento do JavaScript Object Notation (JSON), vimos mais confiança no HTTP e o crescimento do JSON-RPC APIs, enquanto o REST cresceu em popularidade e rapidamente se tornou o padrão de fato para APIs Web hoje.
 
 ## SOAP
+
+O SOAP foi projetado em 1998 por Dave Winer, Don Box, Bob Atkinson e Mohsen Al-Ghosein para a Microsoft Corporation. Seu objetivo foi oferecer um novo protocolo e estrutura de mensagens para a comunicação de aplicações através da Web. Enquanto o SOAP pode ser usado através de diferentes protocolos, requer um cliente SOAP para construir e receber as diferentes requisições, e conta fortemente com a Linguagem de Definição de Serviços Web (WSDL) e XML:
+
 ```
 <?xml version="1.0"?>
 <soap:Envelope xmlns:soap="http://www.w3.org/2001/12/soap-envelope" soap:encodingStyle="http://www.w3.org/2001/12/soapencoding">
@@ -39,3 +42,6 @@ Desde cedo, um dos formatos empresariais mais populares para APIs foi o SOAP. Co
 	</soap:Body>
 </soap:Envelope>
 ```
+
+Desde cedo, o SOAP não teve o apoio mais forte em todas as línguaguens de programação e muitas vezes se tornou uma tarefa entediante aos desenvolvedores integrar o SOAP usando o WSDL - Linguagem de Definição de Serviços Web. Entretanto, as chamadas SOAP podem reter o estado, algo que o REST não foi projetado para fazer.
+
