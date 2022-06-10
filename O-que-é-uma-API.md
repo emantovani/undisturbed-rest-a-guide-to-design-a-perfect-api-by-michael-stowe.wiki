@@ -74,14 +74,15 @@ Como definido pelo Dr. Roy Fielding em sua dissertação de doutorado de 2000, R
 
 |SOAP|RPC|REST|
 |---|---|---|
-|Requer uma biblioteca SOAP no cliente final|Fortemente acoplado| - |
-|Não é fortemente apoiado por todas as linguagens de programação|Pode retornar em qualquer formato, embora normalmente seja fortemente acoplado ao tipo RPC (JSON-RPC)| - |
-|Expõe operações/chamadas à métodos|Requer que o usuário saiba os nomes dos procedimentos| - |
-|Maiores pacores de dados, formato XML necessário|Ordem e parâmetros específicos| - |
-|Todas as chamadas enviadas são através do POST podem ser _stateless_, _stateful_ ou ASDL - Web Service Definitions|Requer uma URI/recurso separada para cada ação/método| - |
-|Mais difícil de utilizada pelos desenvolvedores|Tipicamente utiliza apenas GET/POST| - |
-| - |Exige extensa documentação| - |
-| - |Stateless| - |
+|Requer uma biblioteca SOAP no cliente final|Fortemente acoplado|Não é necessário suporte de biblioteca, normalmente utilizado através de HTTP|
+|Não é fortemente apoiado por todas as linguagens de programação|Pode retornar em qualquer formato, embora normalmente seja fortemente acoplado ao tipo RPC (JSON-RPC)
+|Retorna os dados sem expor os métodos|
+|Expõe operações/chamadas à métodos|Requer que o usuário saiba os nomes dos procedimentos|Suporta qualquer tipo de conteúdo (XML e JSON utilizados principalmente)|
+|Maiores pacores de dados, formato XML necessário|Ordem e parâmetros específicos|Recurso único para múltiplas ações|
+|Todas as chamadas enviadas são através do POST podem ser _stateless_, _stateful_ ou ASDL - Web Service Definitions|Requer uma URI/recurso separada para cada ação/método|Tipicamente usa Verbos de Ação HTTP explícitos (CRUD)|
+|Mais difícil de utilizada pelos desenvolvedores|Tipicamente utiliza apenas GET/POST|A documentação pode ser complementada com hipermídia|
+| - |Exige extensa documentação|Apátridas|
+| - |Stateless|Mais difícil de usar para os desenvolvedores|
 | - |Fácil para que os desenvolvedores comecem a utilizar| - |
 
 Como você pode ver nesta tabela, cada tipo de API oferece diferentes pontos fortes e fracos. REST, no entanto, proporciona uma quantidade substancial de liberdade e flexibilidade, permitindo-lhe construir uma API que atenda às suas necessidades e ao mesmo tempo atendendo às necessidades de clientes diversos.
