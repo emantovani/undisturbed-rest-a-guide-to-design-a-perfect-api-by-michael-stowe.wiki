@@ -45,3 +45,8 @@ O SOAP foi projetado em 1998 por Dave Winer, Don Box, Bob Atkinson e Mohsen Al-G
 
 Desde cedo, o SOAP não teve o apoio mais forte em todas as línguaguens de programação e muitas vezes se tornou uma tarefa entediante aos desenvolvedores integrar o SOAP usando o WSDL - Linguagem de Definição de Serviços Web. Entretanto, as chamadas SOAP podem ser _stateful_, algo que o REST não foi projetado para fazer.
 
+## XML-RPC
+
+Por outro lado, as Remote Procedure Calls, ou RPC APIs, são muito mais rápidas e fáceis de implementar do que as SOAP. O XML-RPC foi a base do SOAP, embora muitos continuassem a utilizá-lo em sua forma mais genérica, fazendo chamadas simples por HTTP com os dados formatados como XML.
+
+Entretanto, como o SOAP, as chamadas RPC são fortemente acopladas e exigem que o usuário não só saiba o nome do procedimento, mas muitas vezes também a ordem dos parâmetros. Isto significa que os desenvolvedores teriam que gastar muito tempo passando pela documentação para utilizar uma API XML-RPC e manter a documentação em sincronia com a API era da maior importância, caso contrário as tentativas de um desenvolvedor de integrá-la seriam inúteis.
