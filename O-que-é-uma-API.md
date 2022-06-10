@@ -63,3 +63,11 @@ Você pode ver a simplicidade que o JSON trouxe à formatação de dados compara
 ```
 {"zipCode": "94108"}
 ```
+
+No entanto, enquanto o JSON apresentou uma melhoria acentuada em relação ao XML, ainda existem desvantagens de um RPC API com JSON-RPC APIs, incluindo URIs aclopadas. Da mesma forma, as JSON-APIs tem sido amplamente adotadas e usadas por empresas como MailChimp, embora muitas vezes sejam mal classificadas como "RESTful".
+
+## REST
+
+Agora a escolha mais popular para o desenvolvimento de APIs, REST ou RESTful APIs foram projetadas para tirar proveito dos protocolos existentes. Enquanto REST pode ser usado sobre quase qualquer protocolo, ele normalmente tira vantagem do HTTP quando usado para APIs Web. Isto significa que os desenvolvedores não precisam instalar bibliotecas ou software adicional para tirar vantagem de uma API REST.
+
+Como definido pelo Dr. Roy Fielding em sua dissertação de doutorado de 2000, REST também oferece uma incrível camada de flexibilidade. Como os dados não serem vinculados a métodos e recursos, REST tem a capacidade de lidar com múltiplos tipos de chamadas, retornar diferentes formatos de dados e até mesmo mudar estruturalmente com o implementação correta de hipermídia.
