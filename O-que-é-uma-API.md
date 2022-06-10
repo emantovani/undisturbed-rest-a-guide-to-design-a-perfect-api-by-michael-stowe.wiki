@@ -32,7 +32,7 @@ Desde cedo, um dos formatos empresariais mais populares para APIs foi o SOAP. Co
 
 O SOAP foi projetado em 1998 por Dave Winer, Don Box, Bob Atkinson e Mohsen Al-Ghosein para a Microsoft Corporation. Seu objetivo foi oferecer um novo protocolo e estrutura de mensagens para a comunicação de aplicações através da Web. Enquanto o SOAP pode ser usado através de diferentes protocolos, requer um cliente SOAP para construir e receber as diferentes requisições, e conta fortemente com a Linguagem de Definição de Serviços Web (WSDL) e XML:
 
-```
+`
 <?xml version="1.0"?>
 <soap:Envelope xmlns:soap="http://www.w3.org/2001/12/soap-envelope" soap:encodingStyle="http://www.w3.org/2001/12/soapencoding">
 	<soap:Body xmlns:m="http://www.example.com/weather">
@@ -41,7 +41,7 @@ O SOAP foi projetado em 1998 por Dave Winer, Don Box, Bob Atkinson e Mohsen Al-G
 		</m:GetWeather>
 	</soap:Body>
 </soap:Envelope>
-```
+`
 
-Desde cedo, o SOAP não teve o apoio mais forte em todas as línguaguens de programação e muitas vezes se tornou uma tarefa entediante aos desenvolvedores integrar o SOAP usando o WSDL - Linguagem de Definição de Serviços Web. Entretanto, as chamadas SOAP podem reter o estado, algo que o REST não foi projetado para fazer.
+Desde cedo, o SOAP não teve o apoio mais forte em todas as línguaguens de programação e muitas vezes se tornou uma tarefa entediante aos desenvolvedores integrar o SOAP usando o WSDL - Linguagem de Definição de Serviços Web. Entretanto, as chamadas SOAP podem ser _stateful_, algo que o REST não foi projetado para fazer.
 
