@@ -71,12 +71,10 @@ No entanto, enquanto o JSON apresentou uma melhoria acentuada em relação ao XM
 Agora a escolha mais popular para o desenvolvimento de APIs, REST ou RESTful APIs foram projetadas para tirar proveito dos protocolos existentes. Enquanto REST pode ser usado sobre quase qualquer protocolo, ele normalmente tira vantagem do HTTP quando usado para APIs Web. Isto significa que os desenvolvedores não precisam instalar bibliotecas ou software adicional para tirar vantagem de uma API REST.
 
 Como definido pelo Dr. Roy Fielding em sua dissertação de doutorado de 2000, REST também oferece uma incrível camada de flexibilidade. Como os dados não serem vinculados a métodos e recursos, REST tem a capacidade de lidar com múltiplos tipos de chamadas, retornar diferentes formatos de dados e até mesmo mudar estruturalmente com o implementação correta de hipermídia.
-
 |SOAP|RPC|REST|
 |---|---|---|
 |Requer uma biblioteca SOAP no cliente final|Fortemente acoplado|Não é necessário suporte de biblioteca, normalmente utilizado através de HTTP|
-|Não é fortemente apoiado por todas as linguagens de programação|Pode retornar em qualquer formato, embora normalmente seja fortemente acoplado ao tipo RPC (JSON-RPC)
-|Retorna os dados sem expor os métodos|
+|Não é fortemente apoiado por todas as linguagens de programação|Pode retornar em qualquer formato, embora normalmente seja fortemente acoplado ao tipo RPC (JSON-RPC)|Retorna os dados sem expor os métodos|
 |Expõe operações/chamadas à métodos|Requer que o usuário saiba os nomes dos procedimentos|Suporta qualquer tipo de conteúdo (XML e JSON utilizados principalmente)|
 |Maiores pacores de dados, formato XML necessário|Ordem e parâmetros específicos|Recurso único para múltiplas ações|
 |Todas as chamadas enviadas são através do POST podem ser _stateless_, _stateful_ ou ASDL - Web Service Definitions|Requer uma URI/recurso separada para cada ação/método|Tipicamente usa Verbos de Ação HTTP explícitos (CRUD)|
