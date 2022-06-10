@@ -88,3 +88,8 @@ Como você pode ver nesta tabela, cada tipo de API oferece diferentes pontos for
 Ao contrário do SOAP, o REST não se limita ao XML, mas pode devolver o XML, JSON, YAML ou qualquer outro formato, dependendo do que o cliente solicitar. E ao contrário do RPC, os usuários não são obrigados a conhecer os nomes dos procedimentos ou parâmetros em uma ordem específica.
 
 Porém você também perde a capacidade de manter o estado em REST, como por exemplo dentro de sessões, podendo ser mais difícil para os desenvolvedores mais novos utiliza-lo. É também importante entendermos o que torna uma REST API RESTful, e porque estas restrições existem antes de construir sua API. Afinal de contas, se você não entender porque algo é projetado da maneira que é, é mais provável que você desconsidere certos elementos e desvie-se do curso, muitas vezes dificultando seu esforços sem mesmo se dar conta.
+
+## Notas do tradutor
+
+Comparing web API types: SOAP, REST, GraphQL and RPC:
+https://www.youtube.com/watch?v=NFw0HznpLlM
