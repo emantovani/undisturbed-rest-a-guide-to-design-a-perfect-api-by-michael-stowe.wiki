@@ -79,9 +79,9 @@ Como definido pelo Dr. Roy Fielding em sua dissertação de doutorado de 2000, R
 |Maiores pacores de dados, formato XML necessário|Ordem e parâmetros específicos|Recurso único para múltiplas ações|
 |Todas as chamadas enviadas são através do POST podem ser _stateless_, _stateful_ ou ASDL - Web Service Definitions|Requer uma URI/recurso separada para cada ação/método|Tipicamente usa Verbos de Ação HTTP explícitos (CRUD)|
 |Mais difícil de utilizada pelos desenvolvedores|Tipicamente utiliza apenas GET/POST|A documentação pode ser complementada com hipermídia|
-| - |Exige extensa documentação|Apátridas|
-| - |Stateless|Mais difícil de usar para os desenvolvedores|
-| - |Fácil para que os desenvolvedores comecem a utilizar| - |
+||Exige extensa documentação|Apátridas|
+||Stateless|Mais difícil de usar para os desenvolvedores|
+||Fácil para que os desenvolvedores comecem a utilizar||
 
 Como você pode ver nesta tabela, cada tipo de API oferece diferentes pontos fortes e fracos. REST, no entanto, proporciona uma quantidade substancial de liberdade e flexibilidade, permitindo-lhe construir uma API que atenda às suas necessidades e ao mesmo tempo atendendo às necessidades de clientes diversos.
 
