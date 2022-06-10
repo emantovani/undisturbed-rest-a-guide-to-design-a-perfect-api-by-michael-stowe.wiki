@@ -72,7 +72,14 @@ Agora a escolha mais popular para o desenvolvimento de APIs, REST ou RESTful API
 
 Como definido pelo Dr. Roy Fielding em sua dissertação de doutorado de 2000, REST também oferece uma incrível camada de flexibilidade. Como os dados não serem vinculados a métodos e recursos, REST tem a capacidade de lidar com múltiplos tipos de chamadas, retornar diferentes formatos de dados e até mesmo mudar estruturalmente com o implementação correta de hipermídia.
 
-** TABELA **
+|SOAP|RPC|REST|
+|---|---|---|
+|Requer uma biblioteca SOAP no cliente final| - | - |
+|Não é fortemente apoiado por todas as linguagens de programação| - | - |
+|Expõe operações/chamadas à métodos| - | - |
+|Maiores pacores de dados, formato XML necessário| - | - |
+|Todas as chamadas enviadas são através do POST podem ser _stateless_, _stateful_ ou ASDL - Web Service Definitions| - | - |
+|Mais difícil de utilizada pelos desenvolvedores| - | - |
 
 Como você pode ver nesta tabela, cada tipo de API oferece diferentes pontos fortes e fracos. REST, no entanto, proporciona uma quantidade substancial de liberdade e flexibilidade, permitindo-lhe construir uma API que atenda às suas necessidades e ao mesmo tempo atendendo às necessidades de clientes diversos.
 
