@@ -32,7 +32,7 @@ Desde cedo, um dos formatos empresariais mais populares para APIs foi o SOAP. Co
 
 O SOAP foi projetado em 1998 por Dave Winer, Don Box, Bob Atkinson e Mohsen Al-Ghosein para a Microsoft Corporation. Seu objetivo foi oferecer um novo protocolo e estrutura de mensagens para a comunicação de aplicações através da Web. Enquanto o SOAP pode ser usado através de diferentes protocolos, requer um cliente SOAP para construir e receber as diferentes requisições, e conta fortemente com a Linguagem de Definição de Serviços Web (WSDL) e XML:
 
-```
+```xml
 <?xml version="1.0"?>
 <soap:Envelope xmlns:soap="http://www.w3.org/2001/12/soap-envelope" soap:encodingStyle="http://www.w3.org/2001/12/soapencoding">
 	<soap:Body xmlns:m="http://www.example.com/weather">
@@ -60,7 +60,7 @@ O JSON foi então desenvolvido para fornecer um formato simples e conciso que pu
 O Yahoo começou a tirar proveito do JSON em 2005, rapidamente seguido por Google em 2006. Desde então, o JSON tem desfrutado de rápida adoção e amplo suporte pelas linguagens de programação, tornando-se o formato de escolha para a maioria dos desenvolvedores.
 Você pode ver a simplicidade que o JSON trouxe à formatação de dados comparando-o com o formato SOAP/ XML acima:
 
-```
+```json
 {"zipCode": "94108"}
 ```
 
